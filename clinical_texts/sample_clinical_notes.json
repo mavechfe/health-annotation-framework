@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CN-001",
+    "text": "Patient presents with a 3-day history of sharp, intermittent chest pain radiating to the left arm, exacerbated by exertion. Denies shortness of breath at rest. ECG shows ST-segment depression in leads V4-V6.",
+    "source_type": "progress_note",
+    "specialty": "cardiology"
+  },
+  {
+    "id": "CN-002",
+    "text": "Diagnosis: Type 2 diabetes mellitus, uncontrolled. HbA1c measured at 9.1%. Patient started on Metformin 500mg BID with plan to titrate to 1000mg BID over 4 weeks. Dietary counseling provided.",
+    "source_type": "progress_note",
+    "specialty": "endocrinology"
+  },
+  {
+    "id": "CN-003",
+    "text": "Comprehensive periodontal evaluation reveals generalized moderate chronic periodontitis with localized severe involvement at teeth #3, #14, and #19. Probing depths range from 4-7mm with bleeding on probing at 62% of sites. Radiographic bone loss of 30-50% noted.",
+    "source_type": "dental_record",
+    "specialty": "periodontics"
+  },
+  {
+    "id": "CN-004",
+    "text": "Patient underwent extraction of impacted third molar #32 under local anesthesia (2% lidocaine with 1:100,000 epinephrine). Surgical flap raised, bone removal with handpiece, tooth sectioned and delivered in two fragments. Hemostasis achieved, wound closed with 3-0 silk sutures.",
+    "source_type": "dental_record",
+    "specialty": "oral_surgery"
+  },
+  {
+    "id": "CN-005",
+    "text": "CBC results: WBC 12.4 x10^9/L (H), RBC 4.2 x10^12/L, Hemoglobin 11.8 g/dL (L), Hematocrit 35.2% (L), Platelets 245 x10^9/L. Differential: Neutrophils 78% (H), Lymphocytes 15% (L). Findings consistent with acute bacterial infection.",
+    "source_type": "lab_report",
+    "specialty": "pathology"
+  },
+  {
+    "id": "CN-006",
+    "text": "Discharge Summary: 72-year-old male admitted for community-acquired pneumonia. Treated with IV ceftriaxone 1g daily and azithromycin 500mg daily for 5 days. Transitioned to oral amoxicillin-clavulanate 875/125mg BID for 5 additional days. Oxygen supplementation weaned. Patient discharged in stable condition.",
+    "source_type": "discharge_summary",
+    "specialty": "pulmonology"
+  },
+  {
+    "id": "CN-007",
+    "text": "Root canal therapy performed on tooth #19 (mandibular first molar). Pulp vitality testing confirmed irreversible pulpitis. Three canals identified and instrumented to working length using rotary NiTi files. Canals irrigated with 2.5% NaOCl and obturated with gutta-percha and AH Plus sealer. Temporary restoration placed with Cavit.",
+    "source_type": "dental_record",
+    "specialty": "endodontics"
+  },
+  {
+    "id": "CN-008",
+    "text": "Patient reports persistent fatigue, unintentional weight loss of 8kg over 3 months, and night sweats. Physical examination reveals bilateral cervical lymphadenopathy. CT scan ordered to evaluate for possible lymphoproliferative disorder.",
+    "source_type": "progress_note",
+    "specialty": "oncology"
+  },
+  {
+    "id": "CN-009",
+    "text": "Chest X-ray PA and lateral views: Heart size normal. Lungs are clear bilaterally without focal consolidation, effusion, or pneumothorax. No acute osseous abnormality. Impression: No acute cardiopulmonary disease.",
+    "source_type": "radiology_report",
+    "specialty": "radiology"
+  },
+  {
+    "id": "CN-010",
+    "text": "Family history significant for coronary artery disease (father, MI at age 52), type 2 diabetes (mother), and breast cancer (maternal aunt). Patient is a non-smoker, drinks alcohol socially (2-3 units/week). Exercises 3 times per week.",
+    "source_type": "progress_note",
+    "specialty": "family_medicine"
+  },
+  {
+    "id": "CN-011",
+    "text": "Temporomandibular joint assessment: Patient reports bilateral TMJ clicking and pain rated 6/10 on VAS, worsening with chewing. Maximum interincisal opening measured at 28mm (restricted). Crepitus noted on right side. MRI recommended to evaluate disc position.",
+    "source_type": "dental_record",
+    "specialty": "orofacial_pain"
+  },
+  {
+    "id": "CN-012",
+    "text": "Lipid panel results: Total cholesterol 268 mg/dL (H), LDL 178 mg/dL (H), HDL 42 mg/dL (L), Triglycerides 240 mg/dL (H). Cardiovascular risk assessment indicates high 10-year ASCVD risk. Recommend initiation of statin therapy.",
+    "source_type": "lab_report",
+    "specialty": "cardiology"
+  },
+  {
+    "id": "CN-013",
+    "text": "Composite resin restoration placed on tooth #8 (maxillary right central incisor), class IV fracture. Shade A2 selected. Acid etch applied for 15 seconds, bonding agent light-cured. Composite placed in incremental layers and light-cured. Final polishing with Sof-Lex discs. Occlusion verified.",
+    "source_type": "dental_record",
+    "specialty": "restorative_dentistry"
+  },
+  {
+    "id": "CN-014",
+    "text": "Patient presents to ED with acute onset severe headache described as 'thunderclap,' rated 10/10, associated with neck stiffness and photophobia. No prior history of migraines. CT head without contrast performed urgently to rule out subarachnoid hemorrhage.",
+    "source_type": "emergency_note",
+    "specialty": "emergency_medicine"
+  },
+  {
+    "id": "CN-015",
+    "text": "Initiated Lisinopril 10mg daily for newly diagnosed essential hypertension. Blood pressure at visit: 158/96 mmHg. Target BP < 130/80 mmHg. Lifestyle modifications discussed including DASH diet, sodium restriction, and regular aerobic exercise. Follow-up in 4 weeks for BP reassessment.",
+    "source_type": "progress_note",
+    "specialty": "internal_medicine"
+  },
+  {
+    "id": "CN-016",
+    "text": "Dental implant placement: Nobel Biocare Replace CC implant (4.3 x 13mm) placed at site #30 following extraction 4 months prior. Adequate bone volume confirmed on CBCT. Primary stability achieved at 35 Ncm. Cover screw placed, flap closed with 4-0 Vicryl sutures. Healing period of 3-4 months before second stage.",
+    "source_type": "dental_record",
+    "specialty": "implantology"
+  },
+  {
+    "id": "CN-017",
+    "text": "Thyroid function tests: TSH 8.72 mIU/L (H), Free T4 0.7 ng/dL (L), Free T3 2.1 pg/mL (normal). Results consistent with primary hypothyroidism. Levothyroxine 50mcg daily initiated. Recheck TSH in 6-8 weeks.",
+    "source_type": "lab_report",
+    "specialty": "endocrinology"
+  },
+  {
+    "id": "CN-018",
+    "text": "Patient is a 45-year-old female with history of rheumatoid arthritis on Methotrexate 15mg weekly and folic acid 1mg daily. Reports morning stiffness lasting 90 minutes and bilateral hand joint swelling. DAS28-ESR score 4.8 indicating moderate disease activity.",
+    "source_type": "progress_note",
+    "specialty": "rheumatology"
+  },
+  {
+    "id": "CN-019",
+    "text": "Scaling and root planing performed in quadrants 1 and 2 under local anesthesia. Ultrasonic and hand instrumentation used. Moderate to heavy subgingival calculus removed. Post-operative instructions given: chlorhexidine 0.12% rinse BID for 2 weeks, soft diet for 24 hours. Re-evaluation in 4-6 weeks.",
+    "source_type": "dental_record",
+    "specialty": "periodontics"
+  },
+  {
+    "id": "CN-020",
+    "text": "MRI Brain with and without contrast: No acute intracranial abnormality. Small vessel ischemic changes in periventricular white matter, age-appropriate. No mass, midline shift, or hydrocephalus. Pituitary gland normal in size and signal. Impression: Age-related white matter changes, no acute pathology.",
+    "source_type": "radiology_report",
+    "specialty": "radiology"
+  },
+  {
+    "id": "CN-021",
+    "text": "Patient complains of burning sensation on tongue and palate for 6 weeks. No visible mucosal lesions on examination. Fungiform papillae appear normal. Taste perception intact. Salivary flow rate measured at 0.3 mL/min (reduced). Differential includes burning mouth syndrome versus nutritional deficiency. Ordered serum B12, folate, iron, and zinc levels.",
+    "source_type": "dental_record",
+    "specialty": "oral_medicine"
+  },
+  {
+    "id": "CN-022",
+    "text": "Colonoscopy findings: Cecum reached. Three sessile polyps identified in the sigmoid colon (5mm, 8mm, and 12mm). All removed by snare polypectomy. Sent for histopathological examination. No evidence of mass lesion or active inflammation. Recommend follow-up colonoscopy in 3 years pending pathology.",
+    "source_type": "procedure_note",
+    "specialty": "gastroenterology"
+  },
+  {
+    "id": "CN-023",
+    "text": "Urinalysis: Color yellow, clarity clear, specific gravity 1.025, pH 5.5, glucose negative, protein trace, blood negative, nitrites positive, leukocyte esterase positive. Microscopy: WBC 25-50/HPF, bacteria moderate. Consistent with urinary tract infection. Urine culture sent.",
+    "source_type": "lab_report",
+    "specialty": "pathology"
+  },
+  {
+    "id": "CN-024",
+    "text": "Past medical history: Hypertension diagnosed 2018, Type 2 DM diagnosed 2020, hyperlipidemia. Surgical history: Appendectomy (2005), right knee arthroscopy (2015). Allergies: Penicillin (rash), Sulfa drugs (anaphylaxis). Current medications: Metformin 1000mg BID, Atorvastatin 20mg daily, Amlodipine 5mg daily.",
+    "source_type": "progress_note",
+    "specialty": "family_medicine"
+  },
+  {
+    "id": "CN-025",
+    "text": "Orthodontic assessment: Class II Division 1 malocclusion with 8mm overjet and 4mm overbite. Moderate crowding in both arches. Cephalometric analysis reveals skeletal Class II pattern (ANB 6 degrees). Treatment plan: Fixed appliances upper and lower, estimated duration 18-24 months. Extraction of premolars considered.",
+    "source_type": "dental_record",
+    "specialty": "orthodontics"
+  },
+  {
+    "id": "CN-026",
+    "text": "Patient admitted with acute exacerbation of COPD. SpO2 88% on room air, improved to 94% on 2L nasal cannula. Started on nebulized albuterol 2.5mg and ipratropium 0.5mg q4h, IV methylprednisolone 40mg q12h, and azithromycin 500mg daily. ABG on admission: pH 7.32, pCO2 52, pO2 58, HCO3 26.",
+    "source_type": "progress_note",
+    "specialty": "pulmonology"
+  },
+  {
+    "id": "CN-027",
+    "text": "Panoramic radiograph reveals: Carious lesion distal #18, periapical radiolucency #30, horizontal bone loss generalized to 30%, impacted #17 and #32 in mesioangular position. No pathologic findings in maxillary sinuses. Condylar morphology within normal limits bilaterally.",
+    "source_type": "dental_record",
+    "specialty": "oral_radiology"
+  },
+  {
+    "id": "CN-028",
+    "text": "Renal function panel: BUN 32 mg/dL (H), Creatinine 1.8 mg/dL (H), eGFR 38 mL/min/1.73m2 (stage 3b CKD), Sodium 141 mEq/L, Potassium 5.2 mEq/L (H), Chloride 104 mEq/L, CO2 20 mEq/L (L). Consistent with chronic kidney disease with mild hyperkalemia and metabolic acidosis.",
+    "source_type": "lab_report",
+    "specialty": "nephrology"
+  },
+  {
+    "id": "CN-029",
+    "text": "Patient is a 28-year-old female presenting for well-woman examination. Last menstrual period 2 weeks ago, regular cycles. Pap smear performed. Breast examination unremarkable. BMI 24.3. Counseled on folic acid supplementation as patient is planning pregnancy within the next year.",
+    "source_type": "progress_note",
+    "specialty": "gynecology"
+  },
+  {
+    "id": "CN-030",
+    "text": "Porcelain-fused-to-zirconia crown cemented on tooth #14. Preparation performed 2 weeks prior with provisional restoration. Crown evaluated for marginal fit, proximal contacts, and occlusion prior to cementation. Cemented with RelyX Unicem self-adhesive resin cement. Excess cement removed. Patient instructed on care.",
+    "source_type": "dental_record",
+    "specialty": "prosthodontics"
+  },
+  {
+    "id": "CN-031",
+    "text": "Echocardiogram report: Left ventricular ejection fraction estimated at 35% (reduced). Moderate mitral regurgitation. Left atrial enlargement. Mild concentric left ventricular hypertrophy. No pericardial effusion. Right ventricular function preserved. Consistent with heart failure with reduced ejection fraction.",
+    "source_type": "diagnostic_report",
+    "specialty": "cardiology"
+  },
+  {
+    "id": "CN-032",
+    "text": "Biopsy of suspicious lesion on left lateral border of tongue, 1.5cm irregular white patch with erythematous border. Incisional biopsy performed under local anesthesia. Specimen sent for histopathological evaluation. Differential diagnosis includes leukoplakia, oral lichen planus, and squamous cell carcinoma. Patient advised to avoid tobacco and alcohol.",
+    "source_type": "dental_record",
+    "specialty": "oral_pathology"
+  },
+  {
+    "id": "CN-033",
+    "text": "Hemoglobin A1c trending: 9.1% (January), 8.3% (April), 7.5% (July), 7.0% (October). Patient has demonstrated consistent improvement with current regimen of Metformin 1000mg BID and Empagliflozin 10mg daily. Continue current medications. Goal HbA1c < 7.0%.",
+    "source_type": "progress_note",
+    "specialty": "endocrinology"
+  },
+  {
+    "id": "CN-034",
+    "text": "Pediatric dental examination: 6-year-old patient with mixed dentition. Caries detected on teeth D and E (primary molars). No abnormalities in eruption pattern. Fluoride varnish applied to all teeth. Sealants recommended for permanent first molars #3, #14, #19, #30 once fully erupted. Oral hygiene instruction given to parent.",
+    "source_type": "dental_record",
+    "specialty": "pediatric_dentistry"
+  },
+  {
+    "id": "CN-035",
+    "text": "Patient reports worsening bilateral knee pain over 6 months, worse with weight-bearing and stair climbing. Morning stiffness lasting 20 minutes. Physical exam: Crepitus on flexion bilaterally, mild effusion right knee, ROM 0-120 degrees bilaterally. X-ray shows moderate joint space narrowing. Assessment: Bilateral knee osteoarthritis, Kellgren-Lawrence grade 3.",
+    "source_type": "progress_note",
+    "specialty": "orthopedics"
+  }
+]

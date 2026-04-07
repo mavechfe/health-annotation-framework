@@ -1,0 +1,767 @@
+{
+  "metadata": {
+    "framework": "Health Data Annotation Framework",
+    "version": "1.0",
+    "author": "Mariana Fernandes",
+    "total_clinical_texts": 35,
+    "annotators": [
+      "annotator_A",
+      "annotator_B",
+      "annotator_C"
+    ],
+    "categories": [
+      "diagnosis",
+      "treatment",
+      "symptom",
+      "medication",
+      "procedure",
+      "lab_result",
+      "patient_history"
+    ]
+  },
+  "quality_metrics": {
+    "total_tasks": 35,
+    "total_disagreements": 13,
+    "disagreement_rate": 0.3714,
+    "fleiss_kappa": 0.6948,
+    "fleiss_kappa_interpretation": "Substantial",
+    "average_pairwise_cohens_kappa": 0.6962,
+    "pairwise_cohens_kappa": {
+      "annotator_A_vs_annotator_B": 0.6644,
+      "annotator_A_vs_annotator_C": 0.7614,
+      "annotator_B_vs_annotator_C": 0.6628
+    },
+    "category_distribution": {
+      "symptom": 6,
+      "medication": 4,
+      "lab_result": 8,
+      "procedure": 8,
+      "diagnosis": 2,
+      "patient_history": 4,
+      "treatment": 3
+    },
+    "annotator_performance": [
+      {
+        "annotator": "annotator_A",
+        "total_annotations": 35,
+        "agreement_with_majority": 32,
+        "agreement_rate": 0.9143
+      },
+      {
+        "annotator": "annotator_B",
+        "total_annotations": 35,
+        "agreement_with_majority": 28,
+        "agreement_rate": 0.8
+      },
+      {
+        "annotator": "annotator_C",
+        "total_annotations": 35,
+        "agreement_with_majority": 31,
+        "agreement_rate": 0.8857
+      }
+    ],
+    "average_nlp_confidence": 0.9605
+  },
+  "annotation_tasks": [
+    {
+      "task_id": "CN-001",
+      "text": "Patient presents with a 3-day history of sharp, intermittent chest pain radiating to the left arm, exacerbated by exerti...",
+      "source_type": "progress_note",
+      "specialty": "cardiology",
+      "pre_classification": "symptom",
+      "confidence_score": 0.967,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "symptom",
+        "annotator_B": "medication",
+        "annotator_C": "symptom"
+      },
+      "adjudicated_label": "symptom",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-002",
+      "text": "Diagnosis: Type 2 diabetes mellitus, uncontrolled. HbA1c measured at 9.1%. Patient started on Metformin 500mg BID with p...",
+      "source_type": "progress_note",
+      "specialty": "endocrinology",
+      "pre_classification": "medication",
+      "confidence_score": 0.965,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "diagnosis",
+        "annotator_B": "medication",
+        "annotator_C": "medication"
+      },
+      "adjudicated_label": "medication",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-003",
+      "text": "Comprehensive periodontal evaluation reveals generalized moderate chronic periodontitis with localized severe involvemen...",
+      "source_type": "dental_record",
+      "specialty": "periodontics",
+      "pre_classification": "lab_result",
+      "confidence_score": 0.955,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "medication",
+        "annotator_B": "diagnosis",
+        "annotator_C": "lab_result"
+      },
+      "adjudicated_label": "lab_result",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-004",
+      "text": "Patient underwent extraction of impacted third molar #32 under local anesthesia (2% lidocaine with 1:100,000 epinephrine...",
+      "source_type": "dental_record",
+      "specialty": "oral_surgery",
+      "pre_classification": "procedure",
+      "confidence_score": 0.957,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "procedure",
+        "annotator_B": "treatment",
+        "annotator_C": "procedure"
+      },
+      "adjudicated_label": "procedure",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-005",
+      "text": "CBC results: WBC 12.4 x10^9/L (H), RBC 4.2 x10^12/L, Hemoglobin 11.8 g/dL (L), Hematocrit 35.2% (L), Platelets 245 x10^9...",
+      "source_type": "lab_report",
+      "specialty": "pathology",
+      "pre_classification": "lab_result",
+      "confidence_score": 0.977,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "lab_result",
+        "annotator_B": "lab_result",
+        "annotator_C": "lab_result"
+      },
+      "adjudicated_label": "lab_result",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-006",
+      "text": "Discharge Summary: 72-year-old male admitted for community-acquired pneumonia. Treated with IV ceftriaxone 1g daily and ...",
+      "source_type": "discharge_summary",
+      "specialty": "pulmonology",
+      "pre_classification": "medication",
+      "confidence_score": 0.958,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "medication",
+        "annotator_B": "medication",
+        "annotator_C": "medication"
+      },
+      "adjudicated_label": "medication",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-007",
+      "text": "Root canal therapy performed on tooth #19 (mandibular first molar). Pulp vitality testing confirmed irreversible pulpiti...",
+      "source_type": "dental_record",
+      "specialty": "endodontics",
+      "pre_classification": "procedure",
+      "confidence_score": 0.967,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "procedure",
+        "annotator_B": "procedure",
+        "annotator_C": "procedure"
+      },
+      "adjudicated_label": "procedure",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-008",
+      "text": "Patient reports persistent fatigue, unintentional weight loss of 8kg over 3 months, and night sweats. Physical examinati...",
+      "source_type": "progress_note",
+      "specialty": "oncology",
+      "pre_classification": "symptom",
+      "confidence_score": 0.97,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "symptom",
+        "annotator_B": "symptom",
+        "annotator_C": "procedure"
+      },
+      "adjudicated_label": "symptom",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-009",
+      "text": "Chest X-ray PA and lateral views: Heart size normal. Lungs are clear bilaterally without focal consolidation, effusion, ...",
+      "source_type": "radiology_report",
+      "specialty": "radiology",
+      "pre_classification": "diagnosis",
+      "confidence_score": 0.942,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "medication",
+        "annotator_B": "diagnosis",
+        "annotator_C": "diagnosis"
+      },
+      "adjudicated_label": "diagnosis",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-010",
+      "text": "Family history significant for coronary artery disease (father, MI at age 52), type 2 diabetes (mother), and breast canc...",
+      "source_type": "progress_note",
+      "specialty": "family_medicine",
+      "pre_classification": "patient_history",
+      "confidence_score": 0.969,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "patient_history",
+        "annotator_B": "patient_history",
+        "annotator_C": "patient_history"
+      },
+      "adjudicated_label": "patient_history",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-011",
+      "text": "Temporomandibular joint assessment: Patient reports bilateral TMJ clicking and pain rated 6/10 on VAS, worsening with ch...",
+      "source_type": "dental_record",
+      "specialty": "orofacial_pain",
+      "pre_classification": "symptom",
+      "confidence_score": 0.978,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "symptom",
+        "annotator_B": "symptom",
+        "annotator_C": "symptom"
+      },
+      "adjudicated_label": "symptom",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-012",
+      "text": "Lipid panel results: Total cholesterol 268 mg/dL (H), LDL 178 mg/dL (H), HDL 42 mg/dL (L), Triglycerides 240 mg/dL (H). ...",
+      "source_type": "lab_report",
+      "specialty": "cardiology",
+      "pre_classification": "lab_result",
+      "confidence_score": 0.976,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "lab_result",
+        "annotator_B": "lab_result",
+        "annotator_C": "lab_result"
+      },
+      "adjudicated_label": "lab_result",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-013",
+      "text": "Composite resin restoration placed on tooth #8 (maxillary right central incisor), class IV fracture. Shade A2 selected. ...",
+      "source_type": "dental_record",
+      "specialty": "restorative_dentistry",
+      "pre_classification": "procedure",
+      "confidence_score": 0.945,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "procedure",
+        "annotator_B": "treatment",
+        "annotator_C": "procedure"
+      },
+      "adjudicated_label": "procedure",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-014",
+      "text": "Patient presents to ED with acute onset severe headache described as 'thunderclap,' rated 10/10, associated with neck st...",
+      "source_type": "emergency_note",
+      "specialty": "emergency_medicine",
+      "pre_classification": "symptom",
+      "confidence_score": 0.971,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "symptom",
+        "annotator_B": "symptom",
+        "annotator_C": "symptom"
+      },
+      "adjudicated_label": "symptom",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-015",
+      "text": "Initiated Lisinopril 10mg daily for newly diagnosed essential hypertension. Blood pressure at visit: 158/96 mmHg. Target...",
+      "source_type": "progress_note",
+      "specialty": "internal_medicine",
+      "pre_classification": "treatment",
+      "confidence_score": 0.96,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "treatment",
+        "annotator_B": "treatment",
+        "annotator_C": "treatment"
+      },
+      "adjudicated_label": "treatment",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-016",
+      "text": "Dental implant placement: Nobel Biocare Replace CC implant (4.3 x 13mm) placed at site #30 following extraction 4 months...",
+      "source_type": "dental_record",
+      "specialty": "implantology",
+      "pre_classification": "procedure",
+      "confidence_score": 0.962,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "procedure",
+        "annotator_B": "procedure",
+        "annotator_C": "procedure"
+      },
+      "adjudicated_label": "procedure",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-017",
+      "text": "Thyroid function tests: TSH 8.72 mIU/L (H), Free T4 0.7 ng/dL (L), Free T3 2.1 pg/mL (normal). Results consistent with p...",
+      "source_type": "lab_report",
+      "specialty": "endocrinology",
+      "pre_classification": "lab_result",
+      "confidence_score": 0.969,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "lab_result",
+        "annotator_B": "lab_result",
+        "annotator_C": "patient_history"
+      },
+      "adjudicated_label": "lab_result",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-018",
+      "text": "Patient is a 45-year-old female with history of rheumatoid arthritis on Methotrexate 15mg weekly and folic acid 1mg dail...",
+      "source_type": "progress_note",
+      "specialty": "rheumatology",
+      "pre_classification": "patient_history",
+      "confidence_score": 0.956,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "patient_history",
+        "annotator_B": "patient_history",
+        "annotator_C": "patient_history"
+      },
+      "adjudicated_label": "patient_history",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-019",
+      "text": "Scaling and root planing performed in quadrants 1 and 2 under local anesthesia. Ultrasonic and hand instrumentation used...",
+      "source_type": "dental_record",
+      "specialty": "periodontics",
+      "pre_classification": "procedure",
+      "confidence_score": 0.969,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "procedure",
+        "annotator_B": "procedure",
+        "annotator_C": "procedure"
+      },
+      "adjudicated_label": "procedure",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-020",
+      "text": "MRI Brain with and without contrast: No acute intracranial abnormality. Small vessel ischemic changes in periventricular...",
+      "source_type": "radiology_report",
+      "specialty": "radiology",
+      "pre_classification": "lab_result",
+      "confidence_score": 0.935,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "lab_result",
+        "annotator_B": "lab_result",
+        "annotator_C": "lab_result"
+      },
+      "adjudicated_label": "lab_result",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-021",
+      "text": "Patient complains of burning sensation on tongue and palate for 6 weeks. No visible mucosal lesions on examination. Fung...",
+      "source_type": "dental_record",
+      "specialty": "oral_medicine",
+      "pre_classification": "symptom",
+      "confidence_score": 0.959,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "symptom",
+        "annotator_B": "symptom",
+        "annotator_C": "medication"
+      },
+      "adjudicated_label": "symptom",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-022",
+      "text": "Colonoscopy findings: Cecum reached. Three sessile polyps identified in the sigmoid colon (5mm, 8mm, and 12mm). All remo...",
+      "source_type": "procedure_note",
+      "specialty": "gastroenterology",
+      "pre_classification": "treatment",
+      "confidence_score": 0.932,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "treatment",
+        "annotator_B": "lab_result",
+        "annotator_C": "treatment"
+      },
+      "adjudicated_label": "treatment",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-023",
+      "text": "Urinalysis: Color yellow, clarity clear, specific gravity 1.025, pH 5.5, glucose negative, protein trace, blood negative...",
+      "source_type": "lab_report",
+      "specialty": "pathology",
+      "pre_classification": "diagnosis",
+      "confidence_score": 0.918,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "diagnosis",
+        "annotator_B": "diagnosis",
+        "annotator_C": "diagnosis"
+      },
+      "adjudicated_label": "diagnosis",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-024",
+      "text": "Past medical history: Hypertension diagnosed 2018, Type 2 DM diagnosed 2020, hyperlipidemia. Surgical history: Appendect...",
+      "source_type": "progress_note",
+      "specialty": "family_medicine",
+      "pre_classification": "patient_history",
+      "confidence_score": 0.978,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "patient_history",
+        "annotator_B": "patient_history",
+        "annotator_C": "patient_history"
+      },
+      "adjudicated_label": "patient_history",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-025",
+      "text": "Orthodontic assessment: Class II Division 1 malocclusion with 8mm overjet and 4mm overbite. Moderate crowding in both ar...",
+      "source_type": "dental_record",
+      "specialty": "orthodontics",
+      "pre_classification": "treatment",
+      "confidence_score": 0.966,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "treatment",
+        "annotator_B": "treatment",
+        "annotator_C": "treatment"
+      },
+      "adjudicated_label": "treatment",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-026",
+      "text": "Patient admitted with acute exacerbation of COPD. SpO2 88% on room air, improved to 94% on 2L nasal cannula. Started on ...",
+      "source_type": "progress_note",
+      "specialty": "pulmonology",
+      "pre_classification": "medication",
+      "confidence_score": 0.966,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "medication",
+        "annotator_B": "medication",
+        "annotator_C": "medication"
+      },
+      "adjudicated_label": "medication",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-027",
+      "text": "Panoramic radiograph reveals: Carious lesion distal #18, periapical radiolucency #30, horizontal bone loss generalized t...",
+      "source_type": "dental_record",
+      "specialty": "oral_radiology",
+      "pre_classification": "lab_result",
+      "confidence_score": 0.972,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "lab_result",
+        "annotator_B": "lab_result",
+        "annotator_C": "lab_result"
+      },
+      "adjudicated_label": "lab_result",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-028",
+      "text": "Renal function panel: BUN 32 mg/dL (H), Creatinine 1.8 mg/dL (H), eGFR 38 mL/min/1.73m2 (stage 3b CKD), Sodium 141 mEq/L...",
+      "source_type": "lab_report",
+      "specialty": "nephrology",
+      "pre_classification": "lab_result",
+      "confidence_score": 0.974,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "diagnosis",
+        "annotator_B": "lab_result",
+        "annotator_C": "lab_result"
+      },
+      "adjudicated_label": "lab_result",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-029",
+      "text": "Patient is a 28-year-old female presenting for well-woman examination. Last menstrual period 2 weeks ago, regular cycles...",
+      "source_type": "progress_note",
+      "specialty": "gynecology",
+      "pre_classification": "patient_history",
+      "confidence_score": 0.965,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "patient_history",
+        "annotator_B": "patient_history",
+        "annotator_C": "patient_history"
+      },
+      "adjudicated_label": "patient_history",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-030",
+      "text": "Porcelain-fused-to-zirconia crown cemented on tooth #14. Preparation performed 2 weeks prior with provisional restoratio...",
+      "source_type": "dental_record",
+      "specialty": "prosthodontics",
+      "pre_classification": "procedure",
+      "confidence_score": 0.963,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "procedure",
+        "annotator_B": "procedure",
+        "annotator_C": "procedure"
+      },
+      "adjudicated_label": "procedure",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-031",
+      "text": "Echocardiogram report: Left ventricular ejection fraction estimated at 35% (reduced). Moderate mitral regurgitation. Lef...",
+      "source_type": "diagnostic_report",
+      "specialty": "cardiology",
+      "pre_classification": "lab_result",
+      "confidence_score": 0.968,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "lab_result",
+        "annotator_B": "lab_result",
+        "annotator_C": "lab_result"
+      },
+      "adjudicated_label": "lab_result",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-032",
+      "text": "Biopsy of suspicious lesion on left lateral border of tongue, 1.5cm irregular white patch with erythematous border. Inci...",
+      "source_type": "dental_record",
+      "specialty": "oral_pathology",
+      "pre_classification": "procedure",
+      "confidence_score": 0.97,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "procedure",
+        "annotator_B": "lab_result",
+        "annotator_C": "procedure"
+      },
+      "adjudicated_label": "procedure",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-033",
+      "text": "Hemoglobin A1c trending: 9.1% (January), 8.3% (April), 7.5% (July), 7.0% (October). Patient has demonstrated consistent ...",
+      "source_type": "progress_note",
+      "specialty": "endocrinology",
+      "pre_classification": "medication",
+      "confidence_score": 0.949,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "medication",
+        "annotator_B": "medication",
+        "annotator_C": "medication"
+      },
+      "adjudicated_label": "medication",
+      "is_disagreement": false
+    },
+    {
+      "task_id": "CN-034",
+      "text": "Pediatric dental examination: 6-year-old patient with mixed dentition. Caries detected on teeth D and E (primary molars)...",
+      "source_type": "dental_record",
+      "specialty": "pediatric_dentistry",
+      "pre_classification": "procedure",
+      "confidence_score": 0.919,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "procedure",
+        "annotator_B": "patient_history",
+        "annotator_C": "procedure"
+      },
+      "adjudicated_label": "procedure",
+      "is_disagreement": true
+    },
+    {
+      "task_id": "CN-035",
+      "text": "Patient reports worsening bilateral knee pain over 6 months, worse with weight-bearing and stair climbing. Morning stiff...",
+      "source_type": "progress_note",
+      "specialty": "orthopedics",
+      "pre_classification": "symptom",
+      "confidence_score": 0.974,
+      "assigned_annotators": [
+        "annotator_A",
+        "annotator_B",
+        "annotator_C"
+      ],
+      "annotations": {
+        "annotator_A": "symptom",
+        "annotator_B": "symptom",
+        "annotator_C": "symptom"
+      },
+      "adjudicated_label": "symptom",
+      "is_disagreement": false
+    }
+  ]
+}
